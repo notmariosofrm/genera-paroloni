@@ -1,0 +1,11 @@
+GENERA-PAROLONI — installazione su iPhone
+
+Questa è una piccola PWA (web app installabile), non un'app firmata dell'App Store.
+
+Per aggiungerla alla schermata Home:
+1. Pubblica il contenuto di questa cartella su un indirizzo HTTPS. Un modo semplice è GitHub Pages: crea un repository, carica tutti i file di questa cartella e attiva Settings > Pages.
+2. Apri l'indirizzo HTTPS pubblicato in Safari su iPhone.
+3. Tocca Condividi (quadrato con freccia) > Aggiungi alla schermata Home.
+4. Conferma con Aggiungi. L'icona "Aa" apparirà come un'app.
+
+Dopo il primo caricamento, la web app può funzionare anche offline grazie alla cache.
